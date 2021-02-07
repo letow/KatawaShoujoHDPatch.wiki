@@ -11,4 +11,4 @@ After releasing the first version of the remaster here I made a post on Reddit a
 
 Anyway, I hope that [Weegeepie](https://www.reddit.com/user/WeegeepieGaming/)'s HD patch will be released one day. I'll be right happy to play it because his patch promises to have a higher quality than mine.
 
-After that, I got a message on Reddit from [Felix Houghton](https://github.com/Fhoughton) offering to help with my project. I accepted it, and now we're working on together.
+After that, I got a message on Reddit from [Felix Houghton](https://github.com/Fhoughton) offering to help with my project. I accepted it, and now we're working on it together.
