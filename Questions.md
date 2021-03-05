@@ -19,6 +19,11 @@ And in this menu turn all checkers on (like on screenshot below), click "OK".
 ![](https://i.imgur.com/quBcMBm.png)  
 Thanks to Nate for advice
 
+## My old save's thumbnail is smaller than the save's frame. How to fix?
+![](https://i.imgur.com/Z3do2x8.png)
+
+Just open the save and overwrite it.
+
 ## Isn't it against the 4LS license?
 
 It's not against their license as long as we don't call the project official or say 4LS approved it.
