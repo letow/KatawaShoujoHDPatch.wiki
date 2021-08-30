@@ -17,7 +17,7 @@ Click RMB on your "Katawa Shoujo.exe" and select "Properties". Then go to the Co
 And in this menu turn all checkers on (like on screenshot below), click "OK". 
 
 ![](https://i.imgur.com/quBcMBm.png)  
-Thanks to Nate for advice
+Thanks to Nate for advice.
 
 ## My old save's thumbnail is smaller than the save's frame. How to fix?
 ![](https://i.imgur.com/Z3do2x8.png)
