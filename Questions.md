@@ -33,7 +33,7 @@ You probably launched an old save of yours. Unfortunately, the old saves contain
 **If it doesn't work:** you go to /KSHD/game/ui/ (for older versions: /dist/game/ui/), delete file "ctc_strip" and rename file "bt-blank" to "ctc_strip" (just like the file you've deleted). The problem will disappear but so CTC-arrow will.  
 Thanks to sqt for advice.
 
-**If it still doesn't work:** I can only offer you to move persistent file in some other folder. The game will create a new persistent file and the issue can be solved. But if not, you could return your progress by returning the old persistent file back to the folder.  
+**If it still doesn't work:** I can only suggest you move persistent file in some other folder. The game will create a new persistent file and the issue can be solved. But if not, you could return your progress by returning the old persistent file back to the folder.  
 (Path to file: *C:\Users\\[YOUR_USERNAME]\AppData\Roaming\RenPy\katawashoujo_actual_1.3\\* for Windows Vista/7/8/10)
 <!---
 ## Isn't it against the 4LS license?
