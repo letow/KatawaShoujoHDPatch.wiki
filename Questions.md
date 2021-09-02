@@ -28,7 +28,7 @@ Just open the save and overwrite it.
 ![](https://i.imgur.com/nqaTx0U.jpg)  
 Thanks to [Ilya Shamanov](https://github.com/iv-shamanow) for screenshot.
 
-You probably launched an old save of yours. Unfortunately, the old saves contains the old settings, so you have to start a new game to make the issue disappear. But firstly, make sure your patch version is **1.1.3 or above**.
+You probably launched an old save of yours. Unfortunately, the old saves contains the old settings and the old issues, so you have to start a new game to make the issue disappear. But firstly, make sure your patch version is **1.1.3 or above**.
 
 **If it doesn't work:** go to /KSHD/game/ui/ (for older versions: /dist/game/ui/), delete file "ctc_strip", download [this image](https://i.imgur.com/lltIT1S.png) (I'll add it with the next update), rename the image to "ctc_strip" (just like the file you've deleted) and place it in "ui" folder. The problem will disappear but so CTC-arrow will.  
 Thanks to sqt for advice.
