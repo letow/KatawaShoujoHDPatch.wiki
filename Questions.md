@@ -22,7 +22,8 @@ Thanks to Nate for advice.
 ## My old save's thumbnail is smaller than the save's frame. How to fix?
 ![](https://i.imgur.com/Z3do2x8.png)
 
-Just open the save and overwrite it.
+Just open the save and overwrite it.  
+But to avoid any problems with saves after installing the patch, I highly recommend starting a new game and skip read text to the moment your previous save was at. "How to turn on Skip mode" is written in Game Manual.pdf in your game folder.
 
 ## I have that-right-bottom-blinking-arrow (CTC-arrow) in a wrong position (like here).
 ![](https://i.imgur.com/nqaTx0U.jpg)  
