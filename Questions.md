@@ -4,7 +4,7 @@
 
 The difference is the resolution. The original game has a resolution of 800x600 that looks bad on modern 16:9 displays due to black bars.
 
-This patch contains upscaled game elements (such as BG's, CG's, sprites, interface elements, etc.) and accordingly modified script files so you can install it and enjoy a visual novel "Katawa Shoujo" in high definition.
+This patch contains upscaled game elements (such as BG's, CG's, sprites, interface elements, etc.) so you can install it and enjoy a visual novel "Katawa Shoujo" in high definition.
 
 ## How do I install the patch?
 
