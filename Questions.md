@@ -29,12 +29,12 @@ But to avoid any problems with saves after installing the patch, I highly recomm
 ![](https://i.imgur.com/nqaTx0U.jpg)  
 Thanks to [Ilya Shamanov](https://github.com/iv-shamanow) for screenshot.
 
-You probably launched an old save of yours. Unfortunately, the old saves contains the old settings and the old issues, so you have to start a new game to make the issue disappear. But firstly, make sure your patch version is **1.1.3 or above**.
+You probably launched an old save of yours. Unfortunately, the old saves contain the old settings and the old issues, so you have to start a new game to make the issue disappear. But firstly, make sure your patch version is **1.1.3 or above**.
 
-**If it doesn't work:** go to /KSHD/game/ui/, delete file "ctc_strip" and rename "ctc_blank" to "ctc_strip" (just like the file you've deleted). The problem will disappear but so CTC-arrow will.  
+**If it doesn't work:** go to /KSHD/game/ui/, delete file "ctc_strip" and rename "ctc_blank" to "ctc_strip" (just like the file you've deleted). The problem will disappear, but so CTC-arrow will.  
 Thanks to sqt for advice.
 
-**If it still doesn't work:** I can only suggest you move persistent file in some other folder. The game will create a new persistent file and the issue can be solved. But if not, you could return your progress by returning the old persistent file back to the folder.  
+**If it still doesn't work:** I can only suggest you move the persistent file to some other folder. The game will create a new persistent file and the issue can be solved. But if not, you could return your progress by returning the old persistent file back to the folder.  
 (Path to file: *C:\Users\\[YOUR_USERNAME]\AppData\Roaming\RenPy\katawashoujo_actual_1.3\\* for Windows Vista/7/8/10)
 
 
@@ -49,4 +49,4 @@ It's not against their license as long as we don't call the project official or 
 
 If you want to thank me, you can just star the repository and share it with your Katawa-lover-friends. That's enough.
 
-If you noticed a bug/mistake, caught a traceback or have any suggestions, you can open an issue here on Github OR email me on <georgeleto@yandex.ru> with tag "Katawa Feedback".
+If you noticed a bug/mistake, caught a traceback or have any suggestions, you can open an issue here on GitHub OR email me on <georgeleto@yandex.ru> with tag "Katawa Feedback".
