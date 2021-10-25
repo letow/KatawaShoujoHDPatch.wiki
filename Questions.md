@@ -49,4 +49,4 @@ It's not against their license as long as we don't call the project official or 
 
 If you want to thank me, you can just star the repository and share it with your Katawa-lover-friends. That's enough.
 
-If you noticed a bug/mistake, caught a traceback or have any suggestions, you can open an issue here on Github OR email me on <quackgamer26@gmail.com> with tag "Katawa Feedback".
+If you noticed a bug/mistake, caught a traceback or have any suggestions, you can open an issue here on Github OR email me on <georgeleto@yandex.ru> with tag "Katawa Feedback".
